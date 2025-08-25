@@ -46,8 +46,7 @@ class HomePage extends StatelessWidget {
           }
         },
       ),
-      body:
-          Center(child: Text(AppString().docs, style: TextStyle(fontSize: 35))),
+      body: Center(child: Text(AppString().docs, style: TextStyle(fontSize: 35))),
     );
   }
 }
